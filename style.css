@@ -1,0 +1,122 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #eaa111, #6610f2);
+  color: white;
+  padding: 120px 0 80px;
+  text-align: center;
+}
+header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Sections */
+section {
+  padding: 80px 0;
+}
+section h2 {
+  font-weight: bold;
+  margin-bottom: 40px;
+  position: relative;
+}
+section h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #eaa111;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Navbar */
+.navbar {
+  background: #343a40;
+  transition: background 0.3s ease-in-out;
+}
+.navbar a {
+  color: white !important;
+  transition: color 0.3s ease-in-out;
+}
+.navbar a:hover {
+  color: #ffc107 !important;
+}
+
+/* About Me */
+#about img {
+  border: 5px solid #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease-in-out;
+}
+#about img:hover {
+  transform: scale(1.05);
+}
+#about p {
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+/* Skills */
+#skills .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 15px;
+}
+#skills .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+#skills i {
+  margin-bottom: 10px;
+}
+
+/* Projects */
+#projects .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 12px;
+}
+#projects .card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+#projects .card-title {
+  font-weight: bold;
+}
+
+/* Contact Info */
+.list-group-item {
+  font-size: 1.05rem;
+  border: none;
+  padding: 12px 15px;
+  background: transparent;
+}
+.list-group-item i {
+  margin-right: 12px;
+  color: #eaa111;
+  font-size: 1.2rem;
+}
+
+/* Footer */
+footer {
+  background: #343a40;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.9rem;
+}
+footer p {
+  margin: 0;
+  opacity: 0.8;
+}
